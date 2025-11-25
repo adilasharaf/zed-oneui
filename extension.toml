@@ -1,0 +1,7 @@
+id = "oneui"
+name = "Oneui"
+version = "0.0.1"
+schema_version = 1
+authors = ["Adil Asharaf <adilshabkv007@gmail.com>"]
+description = "Oneui Theme for Zed"
+repository = "https://github.com/adilasharaf/zed-oneui"
